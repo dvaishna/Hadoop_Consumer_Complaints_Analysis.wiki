@@ -29,6 +29,6 @@ Following are phases of the project:
 
 ## Documentation
 Slide deck: [Consumer_Complaints_Analysis.pdf](https://github.com/dvaishna/BigDataDriven_Consumer_Complaints_Analysis/files/11471105/Consumer_Complaints_Analysis.pdf)
-<br>Term Paper: [Term_Paper_Consumer_Complaints_Analysis.pdf](https://github.com/dvaishna/BigDataDriven_Consumer_Complaints_Analysis/files/11471102/Term_Paper_Consumer_Complaints_Analysis.pdf)
+<br>Term Paper: [Term_Paper_Consumer_Complaints_Analysis.pdf](https://github.com/dvaishna/Hadoop_Consumer_Complaints_Analysis/files/12100720/Term_Paper_Consumer_Complaints_Analysis.pdf)
 <br>Tutorial: [Project_Tutorial.pdf](https://github.com/dvaishna/BigDataDriven_Consumer_Complaints_Analysis/files/11471104/Project_Tutorial.pdf)
 <br>Scripts: [Hadoop_Script_Consumer_Complaints_Analysis.txt](https://github.com/dvaishna/BigDataDriven_Consumer_Complaints_Analysis/files/11471106/Hadoop_Script_Consumer_Complaints_Analysis.txt)
